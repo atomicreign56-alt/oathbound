@@ -1,0 +1,11 @@
+name: Oathbound
+version: 1.0.0
+main: me.oathbound.Oathbound
+api-version: '1.21'
+commands:
+  oath: { usage: "/oath [set <player> <oath> | hammer <player> | stone <player> | marks <player> <amount> | resetcd <player>]" }
+  cast: {}
+  trust: { usage: "/trust <player>" }
+  untrust: { usage: "/untrust <player>" }
+permissions:
+  oathbound.admin: { default: op }

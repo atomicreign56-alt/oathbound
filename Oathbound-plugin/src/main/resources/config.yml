@@ -1,0 +1,20 @@
+# Times in seconds, damage and health: 2 = one heart
+rank2-marks: 3
+rank2-cooldown: 0.75
+rank2-duration: 1.25
+hammer-cooldown: 0.8
+# Carrying the Dragon Egg: total hearts, and cooldown multiplier
+egg-hearts: 20
+egg-cooldown: 0.8
+head-cooldown-minutes: 10
+use-resource-pack: true
+abilities:
+  hunter:  { cooldown: 40, duration: 10, range: 30, bonus: 0.25, passive-arrow: 0.15 }
+  warden:  { cooldown: 45, duration: 6, radius: 6, passive-reduction: 0.1, resistance-level: 2, knockback: 1.2 }
+  phantom: { cooldown: 50, duration: 6 }
+  gambler: { cooldown: 35, duration: 6, penalty: 4, passive-chance: 0.1, wager-multiplier: 2.0, crit-multiplier: 1.5 }
+  reaver:  { cooldown: 45, duration: 8, lifesteal: 0.3, passive-heal: 4 }
+# 9 slots left to right, top to bottom, "" = empty
+recipes:
+  stone: ["DIAMOND", "GOLD_BLOCK", "DIAMOND", "GOLD_BLOCK", "ECHO_SHARD", "GOLD_BLOCK", "DIAMOND", "GOLD_BLOCK", "DIAMOND"]
+  hammer: ["NETHERITE_INGOT", "PLAYER_HEAD", "NETHERITE_INGOT", "", "BREEZE_ROD", "", "", "BREEZE_ROD", ""]
